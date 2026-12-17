@@ -1,0 +1,6 @@
+node_modules/
+*.log
+transcripts.tar.gz
+.makefun/*.local
+__pycache__/
+*.pyc
